@@ -8,9 +8,9 @@ Ce dépôt contient la conception de la base (ERD, modèle des tables), puis les
 
 ## L'ERD
 
-![ERD](docs/erd.png)
+![ERD](docs/floradesk-db.png)
 
-Le fichier source est `docs/erd.drawio` (draw.io).
+Le fichier source est `docs/floradesk-db.drawio` (draw.io).
 
 ### Les relations
 
